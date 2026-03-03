@@ -12,12 +12,18 @@ import {
   MdMap,
   MdAddCard,
   MdAutoAwesome,
+  MdCloudUpload,
+  MdOutlinePageview,
+  MdDelete,
+  MdFindInPage,
+  MdHistory,
+  MdSupportAgent,
 } from "react-icons/md";
 import FeatureCard from "./FeatureCard";
 
 const FeatureGrid = () => {
   const myFeatures = [
-    // --- ACTIONS ---
+    // --- CUSTOMER ---
     {
       title: "Add Customer",
       path: "/add-customer",
@@ -26,24 +32,29 @@ const FeatureGrid = () => {
     },
     {
       title: "Search User",
+      sub: "Search by Last Name",
       path: "/search-lastname",
       icon: MdSearch,
       color: "warning",
     },
+
+    // --- ACCOUNT ---
     {
-      title: "Address Audit",
-      sub: "Check Null/Not Null",
-      icon: MdLocationOn,
-      color: "info",
-      path: "/view-addresses",
+      title: "Open New Account",
+      sub: "Link products to existing users",
+      path: "/create-account",
+      icon: MdAddCard,
+      color: "primary",
     },
     {
       title: "Account Search",
-      sub: "Filter by Bal/Email",
+      sub: "Filter by Balance/Email",
       icon: MdAccountBalance,
       color: "danger",
       path: "/search-accounts",
     },
+
+    // --- TRANSACTIONS ---
     {
       title: "Transactions",
       sub: "Deposit / Withdraw / Transfer",
@@ -52,11 +63,20 @@ const FeatureGrid = () => {
       path: "/transactions",
     },
     {
-      title: "Open New Account",
-      sub: "Link products to existing users",
-      path: "/create-account",
-      icon: MdAddCard, // Fixed: Added missing icon
-      color: "primary",
+      title: "Transaction History",
+      sub: "View all transactions",
+      icon: MdHistory,
+      color: "info",
+      path: "/transaction-history",
+    },
+
+    // --- ADDRESS ---
+    {
+      title: "Address Audit",
+      sub: "Check Null/Not Null",
+      icon: MdLocationOn,
+      color: "info",
+      path: "/view-addresses",
     },
 
     // --- DASHBOARDS ---
@@ -84,12 +104,58 @@ const FeatureGrid = () => {
       icon: MdDashboard,
       color: "success",
     },
+
+    // --- KYC DOCUMENTS (Updated to match all routes in App.js) ---
     {
-      title: "AUG-AI Assistant",
+      title: "Upload KYC (Local)",
+      sub: "Upload to Local Server",
+      path: "/upload-local",
+      icon: MdCloudUpload,
+      color: "info",
+    },
+    {
+      title: "Get Document by ID",
+      sub: "Fetch document by Document ID",
+      path: "/get-document-by-id",
+      icon: MdFindInPage,
+      color: "primary",
+    },
+    {
+      title: "Get Document by Type",
+      sub: "Search by Customer & DocType",
+      path: "/get-document-by-type",
+      icon: MdOutlinePageview,
+      color: "warning",
+    },
+    {
+      title: "Get Documents by Customer",
+      sub: "All docs for a Customer ID",
+      path: "/get-documents-by-customer",
+      icon: MdAccountBalance,
+      color: "success",
+    },
+    {
+      title: "Delete Document",
+      sub: "Soft delete by Document ID",
+      path: "/delete-document-by-id",
+      icon: MdDelete,
+      color: "danger",
+    },
+
+    // --- AI & SUPPORT ---
+    {
+      title: "AI Assistant",
       sub: "Smart Local AI Help",
-      path: "/ai-assistant", // Ensure this matches your App.js route
+      path: "/ai-assistant",
       icon: MdAutoAwesome,
-      color: "dark", // Using dark to make it stand out
+      color: "dark",
+    },
+    {
+      title: "Support",
+      sub: "Get help & support",
+      path: "/support",
+      icon: MdSupportAgent,
+      color: "info",
     },
   ];
 
