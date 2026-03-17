@@ -18,6 +18,7 @@ import {
   MdFindInPage,
   MdHistory,
   MdSupportAgent,
+  MdManageSearch, // Imported a better icon for advanced search
 } from "react-icons/md";
 import FeatureCard from "./FeatureCard";
 
@@ -29,6 +30,14 @@ const FeatureGrid = () => {
       path: "/add-customer",
       icon: MdPersonAdd,
       color: "primary",
+    },
+    // NEW ADVANCED SEARCH CARD
+    {
+      title: "Customer Directory",
+      sub: "Advanced Search & Pagination",
+      path: "/search-customers",
+      icon: MdManageSearch,
+      color: "info",
     },
     {
       title: "Search User",
@@ -105,7 +114,7 @@ const FeatureGrid = () => {
       color: "success",
     },
 
-    // --- KYC DOCUMENTS (Updated to match all routes in App.js) ---
+    // --- KYC DOCUMENTS ---
     {
       title: "Upload KYC (Local)",
       sub: "Upload to Local Server",
