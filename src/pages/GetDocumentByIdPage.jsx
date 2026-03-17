@@ -34,7 +34,6 @@ const GetDocumentByIdPage = () => {
 
     try {
       const res = await getDocumentById(parseInt(docId));
-      // res.data.data contains the Map we created in Spring Boot
       setDoc(res.data.data);
       setMsg({ text: res.data.message || "Success", color: "success" });
     } catch (err) {

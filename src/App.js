@@ -2,7 +2,6 @@ import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-// Core Pages
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Login from "./pages/Login";
@@ -10,9 +9,7 @@ import Signup from "./pages/Signup";
 import Services from "./pages/Services";
 import ErrorPage from "./pages/ErrorPage";
 
-// Customer & Account Management
 import AddCustomer from "./pages/AddCustomer";
-// import SearchCustomer from "./pages/SearchCustomer"; // Commented out until file exists
 import CustomerDashboard from "./pages/CustomerDashboard";
 import AddressList from "./pages/AddressList";
 import AccountSearch from "./pages/AccountSearch";
@@ -20,7 +17,6 @@ import AddressDashboard from "./pages/AddressDashboard";
 import AccountDashboard from "./pages/AccountDashboard";
 import CreateAccount from "./pages/CreateAccount";
 
-// Transactions & AI
 import TransactionPage from "./pages/TransactionPage";
 import TransactionDashboard from "./pages/TransactionDashboard";
 import TransactionHistory from "./pages/TransactionHistory";
@@ -29,14 +25,15 @@ import GetDocumentByIdPage from "./pages/GetDocumentByIdPage";
 import GetDocumentByTypePage from "./pages/GetDocumentByTypePage";
 import GetDocumentsByCustomerPage from "./pages/GetDocumentsByCustomerPage";
 import DeleteDocumentPage from "./pages/DeleteDocumentPage";
-// DOCUMENT MANAGEMENT (New Flow)
-//import ViewDocumentPage from "./pages/ViewDocumentPage";
-import UploadPage from "./pages/UploadPage"; // Local Folder Path
+
+import UploadPage from "./pages/UploadPage";
+import SearchCustomer from "./pages/SearchCustomer";
 function App() {
   return (
     <BrowserRouter>
       <Routes>
         {/* Navigation & Auth */}
+        <Route path="/search-customers" element={<SearchCustomer />} />
         <Route path="/" element={<Home />} />
         <Route path="/dashboard" element={<Home />} />
         <Route path="/about" element={<About />} />
